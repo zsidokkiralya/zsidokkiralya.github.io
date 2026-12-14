@@ -64,6 +64,7 @@ a:focus-visible { outline: 3px solid #34214c; outline-offset: 5px; }
 }
 .site-footer a { text-underline-offset: 3px; }
 .site-footer a:hover { text-decoration: none; }
+.isc-note { padding: .5rem 1rem 1.5rem; text-align: center; font-size: .75rem; color: #3a2751; opacity: .8; }
 .main { display: flex; align-items: center; justify-content: center; flex-direction: column; width: 100%; }
 .home-wrap { display: flex; flex: 1; justify-content: center; align-items: center; }
 .home-main { width: 100%; padding: 4rem 1rem 3rem; }
@@ -148,6 +149,7 @@ a:focus-visible { outline: 3px solid #34214c; outline-offset: 5px; }
 .brand-inner h1 { font-size: clamp(4rem, 15vw, 8rem); }
 .page-subtitle { font-family: 'Silkscreen', monospace; font-size: clamp(1rem, 3vw, 1.25rem); font-weight: 400; margin: 1rem 0 1.8rem; }
 .bio { max-width: 42rem; text-align: center; font-size: clamp(1.05rem, 3vw, 1.35rem); line-height: 1.8; margin: 0 1rem; }
+.error-cat { display: block; width: min(100%, 20rem); height: auto; margin: 0 0 1.5rem; border-radius: 15px; }
 .card-grid { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 1.3rem; max-width: 72rem; width: 100%; }
 .card {
   display: flex;

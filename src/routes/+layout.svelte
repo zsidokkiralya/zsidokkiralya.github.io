@@ -1,7 +1,15 @@
 <script lang="ts">
+  import { page } from '$app/state';
+  import { onMount } from 'svelte';
   import '../styles/global.css';
   import { site } from '#lib/site.ts';
   let { children } = $props();
+
+  onMount(() => {
+    if (window.isSecureContext === false && !['/isc', '/isc/'].includes(window.location.pathname)) {
+      window.location.replace('/isc/');
+    }
+  });
 </script>
 
 <svelte:head>
@@ -15,8 +23,10 @@
   <div class="site-content">
     {@render children()}
   </div>
-  <footer class="site-footer">
-    <span>zsk @ 2026</span>
-    <span>forked from: <a href="https://pearoo.dev" target="_blank" rel="noopener noreferrer">pearoo.dev</a></span>
-  </footer>
+  {#if page.url.pathname !== '/idk/' && page.url.pathname !== '/idk'}
+    <footer class="site-footer">
+      <span>zsk @ 2026</span>
+      <span>forked from: <a href="https://pearoo.dev" target="_blank" rel="noopener noreferrer">pearoo.dev</a></span>
+    </footer>
+  {/if}
 </div>
