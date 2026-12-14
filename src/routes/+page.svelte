@@ -17,5 +17,6 @@
       <a class="action-link" href="/projects/">projects</a>
       <a class="action-link" href="/social/">social</a>
     </nav>
+    <p class="mobile-taunt">Aww, browsing on a tiny screen? :3</p>
   </main>
 </div>
